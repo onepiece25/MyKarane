@@ -113,7 +113,7 @@
             "baedanzy"
         ],
         "description": "Movies & Series",
-        "fileSize": 93572,
+        "fileSize": 93587,
         "repositoryUrl": "https://github.com/onepiece25/MyKarane",
         "language": "id",
         "tvTypes": [
@@ -124,7 +124,7 @@
         ],
         "iconUrl": "https://z1.idlixku.com/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-818cb8f6c7e354579923de084f0940ec228179d486e62302b7077471a4796396"
+        "fileHash": "sha256-01325acd486510b0b0aa09defe7b6ef5c065c4dbb4ff7a8c5b10d09580018d70"
     },
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/Javtiful.cs3",
