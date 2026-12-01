@@ -172,14 +172,14 @@
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/NekoPoi.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "NekoPoi",
         "internalName": "NekoPoi",
         "authors": [
             "danzybae"
         ],
         "description": "Watch free Hentai",
-        "fileSize": 37076,
+        "fileSize": 37039,
         "repositoryUrl": "https://github.com/onepiece25/MyKarane",
         "language": "id",
         "tvTypes": [
@@ -187,7 +187,7 @@
         ],
         "iconUrl": "https://i.pinimg.com/564x/af/a3/86/afa386588abb441de84a1909d31102a9.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-1fde94ad8c6908d82f412f95f406483e594e2dc69a993722a628648bc36adb29"
+        "fileHash": "sha256-081475513157389a3f9222eb71915483ce3eb2f01ae492d8f696b215011cdd3e"
     },
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/WatchHentai.cs3",
