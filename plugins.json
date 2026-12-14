@@ -106,14 +106,14 @@
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/IDLIX.cs3",
         "status": 1,
-        "version": 9,
+        "version": 10,
         "name": "IDLIX",
         "internalName": "IDLIX",
         "authors": [
             "baedanzy"
         ],
         "description": "Movies & Series",
-        "fileSize": 93542,
+        "fileSize": 93491,
         "repositoryUrl": "https://github.com/onepiece25/MyKarane",
         "language": "id",
         "tvTypes": [
@@ -124,7 +124,7 @@
         ],
         "iconUrl": "https://z1.idlixku.com/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-c9f8fba0ec7ec7cffe0e0eac4d592d0d42a7e51354f7ebfd5dcc021f392a8f71"
+        "fileHash": "sha256-925267c5878921e002d5ecd5e637e81316f634dcbb0ae40742dcef9fee03e7db"
     },
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/Javtiful.cs3",
