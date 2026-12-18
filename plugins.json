@@ -156,7 +156,7 @@
             "Phisher98"
         ],
         "description": "Movies & Series",
-        "fileSize": 113307,
+        "fileSize": 113639,
         "repositoryUrl": "https://github.com/onepiece25/MyKarane",
         "language": "id",
         "tvTypes": [
@@ -167,7 +167,7 @@
         ],
         "iconUrl": "https://moviebox.ph/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-c54e498b674d393f2956eab6bd9fbd50f3496d78b28c16e3a8433a154659aa32"
+        "fileHash": "sha256-3b66b7537ab9680feacde97519870e55f5f30c681cd9c19b87f3d9de5fd7c324"
     },
     {
         "url": "https://raw.githubusercontent.com/onepiece25/MyKarane/builds/NekoPoi.cs3",
